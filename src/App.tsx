@@ -50,13 +50,13 @@ export default function App() {
 
   return (
     <>
-      <div
+      <button
         onClick={() => {
           handleChangeCell();
         }}
       >
-        修改单元格
-      </div>
+        点击修改单元格
+      </button>
       <div id="app"></div>
     </>
   );
